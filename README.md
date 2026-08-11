@@ -1,2 +1,1 @@
-# counter
-Word counter
+python counter.py
